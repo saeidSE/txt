@@ -1,0 +1,52 @@
+ترفند های تلگرام:
+
+tg://openmessage?user_id=USERID
+Tg://resolve?domain=USERNAME
+t.me/share/url?text=
+TEXT
+t.me/USERNAME?start=USERID
+t.me/iv?url=URL
+t.me/socks?server=IP&port=PORT
+-TeleTags-
+USERID:آیدی_عددی
+USERNAME:نام_کاربری
+TEXT:پیام_متنی
+URL:لینک
+IP:ایپی
+PORT:پورت
+Tg://call | tg://settings
+
+
+
+ترفند مپ گوگل:
+بجای کوردینیتس مختصات نقطه(طول و عرض جغرافیایی)
+
+https://maps.google.com/?q=COORDINATES&entry=gps
+
+ترفند رهگیری پست:
+بجای ترکینگ کد کد رهگیری مرسوله 
+
+https://tracking.post.ir/search.aspx?id=TRACKINGCODE
+
+لینک های کاربردی
+
+پروکسی تلگرام وقتی تلگرام نمیتوانید بیایید:
+https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt
+
+وقتی کانفیگ لازم بودید(تست‌پینگ‌بگیرید):
+https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/All_Configs_Sub.txt
+
+چندتا ترفند👇
+حالت های متن:
+https://t.me/c/1534481683/59627
+کدرنگ ها:
+https://t.me/c/1534481683/66127
+ربات ماشین حساب توی تلگرام:
+https://t.me/c/1534481683/66800
+لیست ربات های مهم:
+https://t.me/c/1534481683/67840
+راهنمای چنل دسکتاپ:
+https://t.me/c/1534481683/67842
+
+█▀▄ █▀ █░
+█▄▀ ▄█ █▄ (https://t.me/c/1534481683/87589)

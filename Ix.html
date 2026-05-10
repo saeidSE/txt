@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کد تایید</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        #code-input {
+            width: 200px;
+            height: 30px;
+            font-size: 18px;
+            padding: 10px;
+            margin: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        #submit-btn {
+            width: 100px;
+            height: 30px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #submit-btn:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">کد تایید</h2>
+    <p style="text-align: center;">کد خود را وارد کنید</p>
+    <input type="text" id="code-input" placeholder="type here">
+    <button id="submit-btn">[برو]</button>
+<script>
+        const codeInput = document.getElementById('code-input');
+        const submitBtn = document.getElementById('submit-btn');
+submitBtn.addEventListener('click', () => {
+            const code = codeInput.value.trim();
+            if (code) {
+                const link = `https://faradars.org/verify/${code}?lang=fa`;
+                window.location.href = link;
+            } else {
+                alert('لطفا کد را وارد کنید');
+            }
+        });
+    </script>
+</body>
+</html>
